@@ -1,0 +1,15 @@
+# Données de recette : garder les listes privées et les résultats hors Git.
+*.csv
+*.CSV
+*.tsv
+*.TSV
+*.resume.txt
+*_cooldown.txt
+*_cooldown.txt.tmp
+*.lock/
+liste_urls*.txt
+# Utiliser un dossier local/ pour toute autre liste privée.
+local/
+.DS_Store
+__pycache__/
+*.pyc

@@ -6,7 +6,7 @@ Une boîte à outils open source conçue pour faciliter les audits SEO et les re
 
 | Outil | Version | Description |
 | --- | --- | --- |
-| [Redirect Tester](redirect-tester/) | 2.1 | Test en série des statuts HTTP, analyse des chaînes de redirection et export CSV, avec pause en cas de limitation et reprise des travaux. |
+| [Mini Redirect Tester](redirect-tester/) | 2.1 | Test en série des statuts HTTP, analyse des chaînes de redirection et export CSV, avec pause en cas de limitation et reprise des travaux. |
 
 Pour télécharger les fichiers sans Git : **Code → Download ZIP** sur GitHub, puis décompresser l'archive et ouvrir le dossier de l'outil voulu.
 

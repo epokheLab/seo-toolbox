@@ -1,0 +1,3 @@
+# Exemple de format : remplacer les URL ci-dessous par celles à recetter.
+https://example.com/
+https://example.com/page-inexistante

@@ -90,6 +90,10 @@ Chaque 429 est consigné immédiatement. L'attente respecte l'en-tête `Retry-Af
 
 Après trois nouvelles tentatives infructueuses par défaut, le lot est suspendu. Si le serveur impose une attente supérieure au plafond automatique, le lot est également suspendu. Le délai de reprise est sauvegardé sur disque, même si le terminal est fermé pendant l'attente.
 
+![Exemple fictif d'une limitation HTTP 429 persistante : temporisations progressives et suspension automatique du lot](assets/terminal-http-429.png)
+
+*Illustration anonymisée du comportement en cas de limitation persistante. Les URL, le volume, le nombre de requêtes et l'identifiant du terminal sont fictifs.*
+
 Un HTTP 503 avec Retry-After suspend également le lot ; trois 5xx ou trois erreurs réseau consécutifs le suspendent par précaution.
 
 **Respecter les limitations des sites.** Ne pas supprimer le fichier de délai pour contourner une restriction, ne pas multiplier les crawls simultanés et ne pas changer d'IP pour poursuivre. En cas de limitations persistantes, arrêter et convenir d'un débit admissible avec le gestionnaire du site avant de reprendre.

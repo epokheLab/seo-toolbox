@@ -6,6 +6,12 @@ Un outil léger et gratuit pour vérifier un plan de redirection SEO, contrôler
 
 Le script tourne sur votre machine et utilise sa connexion. Il ne contient aucune donnée client, ne nécessite pas de compte et n'envoie pas les résultats vers un service tiers.
 
+## Aperçu dans le terminal
+
+![Mini Redirect Tester : suivi des redirections HTTP 301 jusqu'aux réponses 200](assets/terminal-preview.png)
+
+*Illustration réalisée à partir d'une capture anonymisée : les domaines, chemins et volumes sont fictifs.*
+
 ## Démarrage rapide
 
 1. Télécharger le dépôt avec le bouton **Code → Download ZIP**, puis décompresser l'archive.
